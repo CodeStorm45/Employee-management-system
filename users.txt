@@ -1,0 +1,1 @@
+{'Auwais': {'role': 'tester', 'permissions': ['Read application code', 'Execute testcases', 'Report bugs and defects']}}

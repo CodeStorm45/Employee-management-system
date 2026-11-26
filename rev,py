@@ -1,0 +1,24 @@
+user_inp = input("Enter the numbers: ")
+new_list = user_inp.split()
+numbers = [int(x) for x in new_list]
+
+new = []
+
+updated_list = numbers.pop()
+
+new = updated_list
+
+def rotate_list():
+    for i in range(len(numbers)):
+        string = {new ,numbers[i]}
+    return string
+
+print(f"The new list is: {new}")
+print(f"The updated list is: {updated_list}")
+
+rotate_list()
+
+
+    
+
+

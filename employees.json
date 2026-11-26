@@ -1,0 +1,10 @@
+{
+    "232": {
+        "name": "au",
+        "permissions": [
+            "view_profile",
+            "update_profile",
+            "view_salary"
+        ]
+    }
+}
